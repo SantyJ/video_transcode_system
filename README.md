@@ -44,7 +44,7 @@ The goal of the project is to build a self-organizing, fault-tolerant system whe
 - The video includes the application startup, overview of the key ideas of the project, and a walkthrough of the observability dashboard and it's metrics.
 - For more details on the implementation, analysis and results refer to the [Report](./CS553_Decentralized_Transcoder_System_sj1230_hr458_lk671.pdf).
 
-## Instructions for Empirical Evaluation of the Software:
+## Instructions for Empirical Evaluation of the Software :
 
 ### Comparing Random Offload Routing vs Our Score-based Offload Algorithm
 
